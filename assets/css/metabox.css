@@ -1,0 +1,16 @@
+.bekreon-box .bekreon-lines{margin:8px 0 16px}
+.bekreon-proof{display:flex;gap:16px;align-items:flex-start;padding:12px 0;border-top:1px solid #dcdcde}
+.bekreon-thumb{display:block;max-width:180px;max-height:180px;border:1px solid #c3c4c7;background:#f6f7f7}
+.bekreon-proof__meta p{margin:0 0 6px}
+.bekreon-actions{margin-top:10px!important}
+.bekreon-actions .button{margin-right:6px}
+.bekreon-upload{padding:12px 0;border-top:1px solid #dcdcde}
+.bekreon-message{min-height:1.4em;font-weight:600}
+.bekreon-message.is-error{color:#b32d2e}
+.bekreon-message.is-ok{color:#007017}
+.bekreon-pill{display:inline-block;padding:2px 8px;border-radius:10px;background:#dcdcde;color:#1d2327;font-size:12px;line-height:1.5}
+.bekreon-pill--awaiting,.bekreon-pill--pending{background:#f8e3a6}
+.bekreon-pill--approved{background:#c6e1c6;color:#1b4d1b}
+.bekreon-pill--changes_requested{background:#f4c7c3;color:#6b1b13}
+.bekreon-comment{margin:8px 0;padding:8px 12px;border-left:4px solid #d63638;background:#fcf0f1}
+.bekreon-proof--history{opacity:.65}.bekreon-file-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:120px;height:120px;border:1px solid #c3c4c7;background:#f6f7f7;text-decoration:none}.bekreon-file-tile .dashicons{font-size:40px;width:40px;height:40px}
